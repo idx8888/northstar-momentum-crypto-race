@@ -1,0 +1,15 @@
+{
+  "name": "northstar-momentum-crypto-race",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Low-variance EMA momentum bot racing live crypto paper markets on predicted.gg",
+  "scripts": {
+    "bind": "node bind.mjs",
+    "bot": "node bot.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
